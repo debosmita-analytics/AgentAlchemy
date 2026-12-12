@@ -43,7 +43,23 @@ Relationship Managers
 Retention Operations Team
 Premium Credit Card Customers
 
-**Success Metrics**
+****Success Metrics****
 
-Primary Metric
-Renewal Retention Rate
+**Primary Metric**:
+**Renewal Retention Rate**   :   (Customers Renewed / Customers Eligible for Renewal) × 100
+
+
+**Secondary Success Metric** :
+
+**RM Productivity Improvement**
+
+Measured as:
+
+Time saved preparing retention outreach
+Number of at-risk customers reviewed per RM per week![Uploading Custs_at_risk.png…]()
+
+
+
+
+
+
